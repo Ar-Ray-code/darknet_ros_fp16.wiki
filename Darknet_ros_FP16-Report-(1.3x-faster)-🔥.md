@@ -20,7 +20,7 @@ Let's run that fast object detection algorithm in ROS! [Darknet_ros](https://git
 
 This is a brief explanation of darknet and darknet_ros.
 
-## darknet ROS does not have YOLO v4!
+## Couldn't find darknet_ros (YOLO v4)!
 
 As mentioned above, darknet (YOLO v4) is a project led by Alexey Bochkovskiy, and has 16.5k stars as well as the original. The program has been upgraded to C++, and now supports OpenCV4 and cuDNN, making it very easy to use.
 
