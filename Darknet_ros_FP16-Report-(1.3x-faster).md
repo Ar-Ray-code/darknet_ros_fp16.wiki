@@ -2,6 +2,7 @@ Hello everyone.
 
 In this article, I would like to report a light explanation of darknet_ros + ROS2 Foxy + cuDNN and its benchmark results.
 
+![](https://raw.githubusercontent.com/Ar-Ray-code/darknet_ros_fp16/main/pictures/tinyv4_fp16.png)
 
 If you're reading this article, you're probably already familiar with darknet_ros (or darknet).
 
@@ -236,12 +237,12 @@ source ~/ros2_ws/install/local_setup.bash
 ros2 launch darknet_ros demo-v4-tiny.launch.py
 ```
 
-![](https://storage.googleapis.com/zenn-user-upload/7e2252dcfe142ccf1b39d0d7.jpeg)
+![](https://raw.githubusercontent.com/Ar-Ray-code/darknet_ros_fp16/main/pictures/FP16_detect.jpeg)
 
 If you see cudnn_half=1 while loading, you are good to go.
 
 
-![](https://storage.googleapis.com/zenn-user-upload/11ec2290bd4b7881fef54c90.png)
+![](https://raw.githubusercontent.com/Ar-Ray-code/darknet_ros_fp16/main/pictures/v4-csp-FP16.png)
 
 
 If you can see the image, it's a success. You did it 🎉🎉🎉!
@@ -296,7 +297,7 @@ The following four weight files were used
 
 167FPS on YOLOv4-tiny🔥🔥🔥🔥🔥🔥🔥🔥
 
-![](https://storage.googleapis.com/zenn-user-upload/8c9e317ba17344e303a21b8c.png)
+![](https://raw.githubusercontent.com/Ar-Ray-code/darknet_ros_fp16/main/pictures/rtx2080ti_result.png)
 
 
 ### Environment 2: Jetson AGX Xavier (MAXN)
@@ -320,7 +321,7 @@ YOLOv4.weights and YOLOv4x-mish could not be executed on Jetson AGX Xavier.
 
 98FPS on YOLOv4-tiny🔥🔥🔥🔥🔥🔥🔥🔥
 
-![](https://storage.googleapis.com/zenn-user-upload/7d13220c98c846a771b5a986.png)
+![](https://raw.githubusercontent.com/Ar-Ray-code/darknet_ros_fp16/main/pictures/jetsonagx_result.png)
 
 
 ## Discussion/Conclusion
