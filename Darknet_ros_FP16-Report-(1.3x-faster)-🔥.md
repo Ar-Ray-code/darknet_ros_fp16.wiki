@@ -1,3 +1,7 @@
+This page is a translation of [this page](https://zenn.dev/array/articles/4c82fc8382e62d) into English. Please let me know if there are any mistakes.
+
+---
+
 Hello everyone.
 
 In this article, I would like to report a light explanation of darknet_ros + ROS2 Foxy + cuDNN and its benchmark results.
