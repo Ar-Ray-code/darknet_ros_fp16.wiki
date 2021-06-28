@@ -12,7 +12,7 @@ If you're reading this article, you're probably already familiar with darknet_ro
 
 Yes, it's the first program you think of when you want to do AI-based object detection with your robot! It is an open-source fast object detection program developed by Joseph Redmon, and it is unique in that it is written in C from the beginning without relying on TensorFlow or Caffe.
 
-The impact of this paper and program was so great that its [GitHub page](https://github.com/pjreddie/darknet) has 2.9k stars and 17.4k forks.
+The impact of this paper and program was so great that its [GitHub page](https://github.com/pjreddie/darknet) has 20.9k stars and 17.4k forks.
 
 Since then, its derivatives YOLO v4 (Alexey Bochkovskiy), YOLO R and Scaled-YOLO v4 (Kin-Yiu, Wong), and YOLO v5 (Glenn Jocher) have been developed and ported to various languages and libraries such as matlab and OpenCV. It has been ported to various languages and libraries such as matlab and OpenCV.
 
